@@ -1,0 +1,9 @@
+Creo que las APIs son muy útiles para las comunidades porque ayudan a conectar diferentes
+aplicaciones de manera sencilla. Por ejemplo, si un vecino quiere avisar sobre un problema o
+una alerta desde su teléfono, la API se encarga de mandar esa información directamente a una
+lista centralizada. De esta forma, los reportes no se pierden en grupos de chat desordenados,
+sino que quedan guardados en un solo lugar. Además, gracias a las APIs, otras herramientas
+como un mapa interactivo del barrio podrían leer esa misma lista de reportes para mostrarlos
+en un mapa en tiempo real para todos. Esto ayuda a que todos los vecinos estén bien informados,
+colaboren mejor y se organicen de forma mucho más rápida ante cualquier emergencia o necesidad
+que ocurra dentro de la comunidad.

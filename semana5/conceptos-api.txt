@@ -1,0 +1,5 @@
+1. ¿Qué hace la ruta POST /reporte?
+Esta ruta sirve para recibir información o mensajes que el usuario envía al servidor. Cuando le mandamos un mensaje (por ejemplo, "Un reporte"), el servidor nos responde confirmando que lo recibió y nos muestra ese mismo mensaje de vuelta.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+Podría servir para que los vecinos reporten problemas del barrio, como un foco de luz roto o una calle en mal estado. El vecino escribe el problema en su celular, lo envía, y el servidor lo recibe para que quede guardado en una lista de tareas pendientes por solucionar.

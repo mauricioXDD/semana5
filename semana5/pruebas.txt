@@ -1,0 +1,8 @@
+Ruta: http://localhost:3000
+Lo que pasa: Abre una página en blanco que solo dice "Servidor activo". Es la página de inicio.
+
+Ruta: http://localhost:3000/saludo
+Lo que pasa: Muestra en la pantalla el mensaje "Hola comunidad". Sirve para mandar un saludo sencillo.
+
+Ruta: http://localhost:3000/mensaje/juan
+Lo que pasa: Muestra "Hola juan". Si cambias la palabra "juan" del final por cualquier otro nombre en la barra de direcciones, el saludo cambia automáticamente a ese nombre.
